@@ -1,0 +1,41 @@
+{
+  "name": "blockchain",
+  "version": "1.0.0",
+  "description": "Hardhat 3 Solidity smart contract project",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "hardhat build",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat ignition deploy ignition/modules/Counter.ts",
+    "deploy:sepolia": "hardhat ignition deploy ignition/modules/Counter.ts --network sepolia",
+    "deploy:hoodi": "hardhat ignition deploy ignition/modules/Counter.ts --network hoodi",
+    "deploy:hoodi:verify": "hardhat ignition deploy ignition/modules/Counter.ts --network hoodi --verify",
+    "deploy:script": "hardhat run scripts/deploy-counter.ts --network hoodi",
+    "deploy:contact": "hardhat run scripts/deploy-contact.ts --network hoodi",
+    "deploy:token": "hardhat run scripts/deploy-token.ts --network hoodi",
+    "deploy:script:sepolia": "hardhat run scripts/deploy-counter.ts --build-profile production --network sepolia",
+    "deploy:script:hoodi": "hardhat run scripts/deploy-counter.ts --build-profile production --network hoodi",
+    "verify:hoodi": "hardhat verify 0xae04ed64b0487d24dd3d9ec60cf761ea16256db3  --network hoodi",
+    "verify:sepolia": "hardhat verify --network sepolia"
+  },
+  "keywords": [
+    "hardhat",
+    "solidity",
+    "ethereum",
+    "smart-contracts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.5",
+    "@types/node": "^25.7.0",
+    "hardhat": "^3.4.5",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "ethers": "^6.16.0"
+  }
+}
